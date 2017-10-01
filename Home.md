@@ -1,1 +1,1 @@
-Welcome to the ICCE wiki!
+[#include in source or header?](https://github.com/FastjacktheV/ICCE/wiki/Including-source-VS-including-in-header)
