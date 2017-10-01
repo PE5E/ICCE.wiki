@@ -9,4 +9,4 @@ See this link:
 In this course, when using internal header (.ih) files
 * Feel free to use namespaces even in header file
 * #include  everything in .ih
-* only include header file in your source
+* (only) include header file in every source
