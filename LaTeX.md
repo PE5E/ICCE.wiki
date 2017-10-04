@@ -4,7 +4,7 @@ Voor _python pygments_
 sudo apt-get install python-pygments
 
 # Gebruik:
-### een titel maken:
+### een titel maken met automatische nummering:
 `\begin{section)`
 ### een titel zonder automatische nummering:
 `\begin*{section}`
