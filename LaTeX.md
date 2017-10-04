@@ -1,7 +1,7 @@
 Installatie _minted_:
-sudo apt-get install texlive-latex-extra 
+`sudo apt-get install texlive-latex-extra `
 Voor _python pygments_
-sudo apt-get install python-pygments
+`sudo apt-get install python-pygments`
 
 # Gebruik:
 ### een titel maken met automatische nummering:
