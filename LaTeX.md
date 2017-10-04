@@ -15,6 +15,7 @@ Op de zelfde manier zijn er ook \subsection, \subsubsection, \subsubsubsection..
 `\end{cpp}`
 ### code uit een .cc bestand invoegen:
 `\inputminted[linenos=true, frame=lines]{cpp}{../19/main.cc}`
+
 n.b. `../`  betekent 1 folder omhoog vanaf de lokatie van het .tex bestand.
 
 
