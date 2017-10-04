@@ -14,6 +14,7 @@ Op de zelfde manier zijn er ook \subsection, \subsubsection, \subsubsubsection..
 `void myFun(string &&myString)`
 `\end{cpp}`
 ### code uit een .cc bestand invoegen:
-`\inputminted[linenos=true, frame=lines]{make}{../19/makefile}`
+`\inputminted[linenos=true, frame=lines]{cpp}{../19/main.cc}`
+n.b. `../`  betekent 1 folder omhoog vanaf de lokatie van het .tex bestand.
 
 
