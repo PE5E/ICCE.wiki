@@ -1,6 +1,7 @@
-Installatie _minted_:
+Installatie _minted_ : 
+
 `sudo apt-get install texlive-latex-extra `
-Voor _python pygments_
+
 `sudo apt-get install python-pygments`
 
 # Gebruik:
